@@ -1,314 +1,342 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Joomla Solutions - Stop wasting money on Joomla extensions. Learn the Clean Slate Methodology from 30+ years of professional experience.">
-    <title>Joomla Solutions - Coming Soon</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Proza+Libre:wght@400;600;700&display=swap" rel="stylesheet">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Joomla Solutions - Stop wasting money on Joomla extensions. Learn the Clean Slate Methodology from 30+ years of professional experience.">
+<title>Joomla Solutions - Coming Soon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Proza+Libre:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-        body {
-            font-family: 'Proza Libre', Georgia, serif;
-            background: #121212;
-            color: #94a3b8;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-        }
+body {
+  font-family: 'Proza Libre', Georgia, serif;
+  background: #121212;
+  color: #94a3b8;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
 
-        .container {
-            max-width: 800px;
-            text-align: center;
-            background: #252525;
-            padding: 60px 40px;
-            border-radius: 8px;
-        }
+.container {
+  max-width: 800px;
+  text-align: center;
+  background: #252525;
+  padding: 60px 40px;
+  border-radius: 8px;
+}
 
-        .logo {
-            font-size: 3rem;
-            font-weight: 700;
-            margin-bottom: 10px;
-            color: #22ccbb;
-        }
+.logo {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #22ccbb;
+}
 
-        .tagline {
-            font-size: 1.3rem;
-            margin-bottom: 40px;
-            color: #44dd88;
-            font-weight: 500;
-        }
+.tagline {
+  font-size: 1.3rem;
+  margin-bottom: 40px;
+  color: #44dd88;
+  font-weight: 500;
+}
 
-        .coming-soon {
-            font-size: 1.1rem;
-            margin-bottom: 50px;
-            line-height: 1.8;
-            color: #94a3b8;
-        }
+/* AGITATE -- name the pain before the solution */
+.pain-statement {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  line-height: 1.8;
+  color: #94a3b8;
+  border-left: 3px solid #ee9944;
+  padding: 15px 20px;
+  text-align: left;
+  background: #1e1e1e;
+  border-radius: 0 4px 4px 0;
+}
 
-        .coming-soon strong {
-            color: #22ccbb;
-        }
+.coming-soon {
+  font-size: 1.1rem;
+  margin-bottom: 50px;
+  margin-top: 30px;
+  line-height: 1.8;
+  color: #94a3b8;
+}
 
-        .value-props {
-            text-align: left;
-            margin: 40px auto;
-            max-width: 600px;
-        }
+.coming-soon strong {
+  color: #22ccbb;
+}
 
-        .value-prop {
-            margin-bottom: 25px;
-            padding-left: 30px;
-            position: relative;
-        }
+.value-props {
+  text-align: left;
+  margin: 40px auto;
+  max-width: 600px;
+}
 
-        .value-prop::before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            color: #44dd88;
-            font-weight: bold;
-            font-size: 1.4rem;
-        }
+.value-prop {
+  margin-bottom: 25px;
+  padding-left: 30px;
+  position: relative;
+}
 
-        .value-prop strong {
-            color: #22ccbb;
-            display: block;
-            margin-bottom: 5px;
-            font-size: 1.1rem;
-        }
+.value-prop::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #44dd88;
+  font-weight: bold;
+  font-size: 1.4rem;
+}
 
-        .cta-section {
-            margin-top: 50px;
-        }
+.value-prop strong {
+  color: #22ccbb;
+  display: block;
+  margin-bottom: 5px;
+  font-size: 1.1rem;
+}
 
-        .cta-section h2 {
-            color: #22ccbb;
-        }
+.cta-section {
+  margin-top: 50px;
+}
 
-        .cta-section > p {
-            color: #94a3b8;
-        }
+.cta-section h2 {
+  color: #22ccbb;
+}
 
-        .waitlist-form {
-            display: flex;
-            gap: 10px;
-            max-width: 500px;
-            margin: 30px auto;
-            flex-wrap: wrap;
-            justify-content: center;
-        }
+.cta-section > p {
+  color: #94a3b8;
+}
 
-        .waitlist-form input[type="email"] {
-            flex: 1;
-            min-width: 250px;
-            padding: 15px 20px;
-            border: 1px solid #3a3a3a;
-            border-radius: 4px;
-            font-size: 1rem;
-            background: #3a3a3a;
-            color: #f8fafc;
-            font-family: 'Proza Libre', Georgia, serif;
-        }
+/* REAL SCARCITY statement */
+.scarcity-note {
+  font-size: 0.95rem;
+  color: #ee9944;
+  margin-bottom: 25px;
+  font-style: italic;
+}
 
-        .waitlist-form input[type="email"]::placeholder {
-            color: #64748b;
-        }
+.waitlist-form {
+  display: flex;
+  gap: 10px;
+  max-width: 500px;
+  margin: 30px auto;
+  flex-wrap: wrap;
+  justify-content: center;
+}
 
-        .waitlist-form button {
-            padding: 15px 40px;
-            border: none;
-            border-radius: 4px;
-            background: #22ccbb;
-            color: #121212;
-            font-size: 1rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: background 0.2s, box-shadow 0.2s;
-            font-family: 'Proza Libre', Georgia, serif;
-        }
+.waitlist-form input[type="email"] {
+  flex: 1;
+  min-width: 250px;
+  padding: 15px 20px;
+  border: 1px solid #3a3a3a;
+  border-radius: 4px;
+  font-size: 1rem;
+  background: #3a3a3a;
+  color: #f8fafc;
+  font-family: 'Proza Libre', Georgia, serif;
+}
 
-        .waitlist-form button:hover {
-            background: #1ab5a3;
-            box-shadow: 0 5px 20px rgba(34, 204, 187, 0.3);
-        }
+.waitlist-form input[type="email"]::placeholder {
+  color: #64748b;
+}
 
-        .youtube-link {
-            margin-top: 30px;
-        }
+.waitlist-form button {
+  padding: 15px 40px;
+  border: none;
+  border-radius: 4px;
+  background: #22ccbb;
+  color: #121212;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+  font-family: 'Proza Libre', Georgia, serif;
+}
 
-        .youtube-link a {
-            color: #22ccbb;
-            text-decoration: none;
-            font-size: 1.1rem;
-            border-bottom: 2px solid transparent;
-            transition: border-color 0.3s;
-            padding-bottom: 2px;
-        }
+.waitlist-form button:hover {
+  background: #1ab5a3;
+  box-shadow: 0 5px 20px rgba(34, 204, 187, 0.3);
+}
 
-        .youtube-link a:hover {
-            border-bottom-color: #22ccbb;
-        }
+.youtube-link {
+  margin-top: 30px;
+}
 
-        .footer {
-            margin-top: 60px;
-            padding-top: 30px;
-            border-top: 1px solid #3a3a3a;
-            font-size: 0.9rem;
-            color: #64748b;
-        }
+.youtube-link a {
+  color: #22ccbb;
+  text-decoration: none;
+  font-size: 1.1rem;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.3s;
+  padding-bottom: 2px;
+}
 
-        .footer p {
-            color: #64748b;
-        }
+.youtube-link a:hover {
+  border-bottom-color: #22ccbb;
+}
 
-        @media (max-width: 600px) {
-            body {
-                padding: 20px 0;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-            }
+.footer {
+  margin-top: 60px;
+  padding-top: 30px;
+  border-top: 1px solid #3a3a3a;
+  font-size: 0.9rem;
+}
 
-            .container {
-                padding: 30px 20px;
-                margin: 0 20px;
-                width: calc(100% - 40px);
-                max-width: 100%;
-                overflow: hidden;
-            }
+.footer p {
+  color: #64748b;
+}
 
-            .logo {
-                font-size: 1.4rem;
-                margin-bottom: 15px;
-                word-break: keep-all;
-                white-space: nowrap;
-            }
+@media (max-width: 600px) {
+  body {
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
 
-            .tagline {
-                font-size: 1.1rem;
-                margin-bottom: 30px;
-            }
+  .container {
+    padding: 30px 20px;
+    margin: 0 20px;
+    width: calc(100% - 40px);
+    max-width: 100%;
+    overflow: hidden;
+  }
 
-            .coming-soon {
-                font-size: 1rem;
-                margin-bottom: 40px;
-            }
+  .logo {
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    word-break: keep-all;
+    white-space: nowrap;
+  }
 
-            .value-props {
-                text-align: left;
-                margin: 30px auto;
-            }
+  .tagline {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+  }
 
-            .value-prop {
-                margin-bottom: 30px;
-                padding-left: 35px;
-            }
+  .coming-soon {
+    font-size: 1rem;
+    margin-bottom: 40px;
+  }
 
-            .value-prop strong {
-                font-size: 1rem;
-                margin-bottom: 8px;
-            }
+  .value-props {
+    text-align: left;
+    margin: 30px auto;
+  }
 
-            .cta-section {
-                margin-top: 40px;
-            }
+  .value-prop {
+    margin-bottom: 30px;
+    padding-left: 35px;
+  }
 
-            .cta-section h2 {
-                font-size: 1.3rem !important;
-            }
+  .value-prop strong {
+    font-size: 1rem;
+    margin-bottom: 8px;
+  }
 
-            .waitlist-form {
-                flex-direction: column;
-                margin: 25px auto;
-                max-width: 70%;
-            }
+  .cta-section {
+    margin-top: 40px;
+  }
 
-            .waitlist-form input[type="email"],
-            .waitlist-form button {
-                width: 100%;
-                max-width: 100%;
-                min-width: 0;
-                padding: 16px 18px;
-                font-size: 0.95rem;
-                box-sizing: border-box;
-            }
+  .cta-section h2 {
+    font-size: 1.3rem !important;
+  }
 
-            .waitlist-form input[type="email"] {
-                border-radius: 4px;
-            }
+  .waitlist-form {
+    flex-direction: column;
+    margin: 25px auto;
+    max-width: 70%;
+  }
 
-            .youtube-link {
-                margin-top: 35px;
-            }
+  .waitlist-form input[type="email"],
+  .waitlist-form button {
+    width: 100%;
+    font-size: 0.95rem;
+    box-sizing: border-box;
+  }
 
-            .footer {
-                margin-top: 50px;
-                padding-top: 25px;
-            }
-        }
-    </style>
+  .waitlist-form input[type="email"] {
+    border-radius: 4px;
+  }
+
+  .youtube-link {
+    margin-top: 35px;
+  }
+
+  .footer {
+    margin-top: 50px;
+    padding-top: 25px;
+  }
+}
+</style>
 </head>
 <body>
-    <div class="container">
-        <div class="logo">Joomla.Solutions</div>
-        <div class="tagline">Professional Joomla Without the Bloat</div>
+<div class="container">
 
-        <div class="coming-soon">
-            <p><strong>Something different is coming...</strong></p>
-            <p style="margin-top: 15px;">After 30+ years as a professional video editor and Apple Authorized Trainer, I've learned one thing: most people go looking for solutions before realizing they already have them. Core Joomla and the Astroid Framework cover almost everything you'll ever need.<br><br>You just needed someone to show you how.</p>
-        </div>
+  <div class="logo">Joomla.Solutions</div>
+  <div class="tagline">Professional Joomla Without the Bloat</div>
 
-        <div class="value-props">
-            <div class="value-prop">
-                <strong>Unlock the Hidden Power of Core Joomla</strong>
-                <span>You'll be amazed how much more it can do out of the box.</span>
-            </div>
+  <!-- AGITATE: name the pain before the solution -->
+  <div class="pain-statement">
+    Most Joomla sites are held together by extensions nobody fully understands. When one breaks, everything breaks. And the tutorials that got you here never explained why.
+  </div>
 
-            <div class="value-prop">
-                <strong>The Clean Slate Methodology</strong>
-                <span>Start clean. Think smarter. Make it better every time.</span>
-            </div>
+  <div class="coming-soon">
+    <p><strong>Something different is coming.</strong></p>
+    <p style="margin-top: 15px;">After 30+ years as a professional video editor and Apple Authorized Trainer, I've learned one thing: most people go looking for solutions before realising they already have them. Core Joomla and the Astroid Framework cover almost everything you'll ever need.<br><br>You just needed someone to show you how.</p>
+  </div>
 
-            <div class="value-prop">
-                <strong>No More Extensions Graveyard</strong>
-                <span>Know your tools. Skip the bloat. Almost everything you need is already here.</span>
-            </div>
-        </div>
-
-        <div class="cta-section">
-            <h2 style="margin-bottom: 20px; font-size: 1.5rem;">Join the Waitlist</h2>
-            <p style="margin-bottom: 20px;">Be the first to know when we launch. No spam, just value.</p>
-
-            <form class="waitlist-form" action="https://formspree.io/f/mlgwbbzl" method="POST">
-                <input type="hidden" name="_next" value="https://joomla.solutions">
-                <input type="email" name="email" placeholder="your.email@example.com" required>
-                <button type="submit">Notify Me</button>
-            </form>
-
-            <div class="youtube-link">
-                <p>In the meantime, check out:</p>
-                <p style="margin-top: 10px;">
-                    <a href="https://www.youtube.com/@Astroid-Joomla-Seamlessly" target="_blank" rel="noopener">
-                        📺 40+ Free Joomla Tutorials on YouTube →
-                    </a>
-                </p>
-            </div>
-        </div>
-
-        <div class="footer">
-            <p>Joomla.Solutions &copy; 2026</p>
-            <p style="margin-top: 10px;">Built with systematic precision. No unnecessary extensions.</p>
-        </div>
+  <div class="value-props">
+    <div class="value-prop">
+      <strong>Unlock the Hidden Power of Core Joomla</strong>
+      <span>You'll be amazed how much more it can do out of the box.</span>
     </div>
+
+    <div class="value-prop">
+      <strong>The Clean Slate Methodology</strong>
+      <span>Start clean. Think smarter. Make it better every time.</span>
+    </div>
+
+    <div class="value-prop">
+      <strong>No More Extensions Graveyard</strong>
+      <span>Know your tools. Skip the bloat. Almost everything you need is already here.</span>
+    </div>
+  </div>
+
+  <div class="cta-section">
+    <h2 style="margin-bottom: 20px; font-size: 1.5rem;">Join the Waitlist</h2>
+    <p style="margin-bottom: 10px;">Be the first to know when we launch. No spam, just value.</p>
+
+    <!-- REAL SCARCITY: finite enrollment, honest reason -->
+    <p class="scarcity-note">First cohort will be limited to ensure every student gets direct support. Join the waitlist to be considered.</p>
+
+    <form class="waitlist-form" action="https://formspree.io/f/mlgwbbzl" method="POST">
+      <input type="hidden" name="_next" value="https://joomla.solutions">
+      <input type="email" name="email" placeholder="your.email@example.com" required>
+      <button type="submit">Notify Me</button>
+    </form>
+
+    <div class="youtube-link">
+      <p>In the meantime, check out:</p>
+      <p style="margin-top: 10px;">
+        <a href="https://www.youtube.com/@Astroid-Joomla-Seamlessly" target="_blank" rel="noopener">
+          40+ Free Joomla Tutorials on YouTube
+        </a>
+      </p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>Joomla.Solutions &copy; 2026</p>
+    <p style="margin-top: 10px;">Built with systematic precision. No unnecessary extensions.</p>
+  </div>
+
+</div>
 </body>
 </html>
