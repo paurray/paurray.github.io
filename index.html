@@ -1,570 +1,523 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Joomla.Solutions: Escape the Extensions and Template Cycle</title>
+    <title>Joomla.Solutions | Understand Joomla. Build Better Websites.</title>
 
-    <!-- Google Fonts -->
+    <meta name="description" content="Learn to build, manage and maintain better Joomla websites. Understand the tools you already have, reduce unnecessary extensions and take control of your website.">
+
+    <meta name="robots" content="index, follow">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Proza+Libre:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Proza+Libre:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
-        /* General styles */
+        /* ---------------------------------
+           General page styling
+        --------------------------------- */
 
         * {
-            margin: 0;
-            padding: 0;
             box-sizing: border-box;
         }
 
-        html {
-            font-size: 100%;
-        }
-
         body {
-            font-family: 'Proza Libre', Georgia, serif;
+            margin: 0;
+            padding: 30px 15px;
             background: #121212;
-            color: #d4dde8;
-            font-size: 1.0625rem;
+            color: #eeeeee;
+            font-family: 'Proza Libre', sans-serif;
             line-height: 1.7;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
         }
 
         .container {
-            max-width: 800px;
-            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 45px;
             background: #252525;
-            padding: 60px 40px;
-            border-radius: 8px;
+            border-radius: 12px;
         }
 
-        /* Header */
+        h1, h2, h3 {
+            line-height: 1.3;
+        }
 
-        .logo {
-            font-size: 3rem;
-            font-weight: 700;
-            margin-bottom: 10px;
+        h1 {
+            margin: 0;
             color: #22ccbb;
+            font-size: 2.8rem;
+        }
+
+        h2 {
+            margin-top: 0;
+            color: #22ccbb;
+            font-size: 1.8rem;
+        }
+
+        p {
+            margin: 0 0 20px;
+        }
+
+        a {
+            color: #44dd88;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+
+        /* ---------------------------------
+           Header
+        --------------------------------- */
+
+        header {
+            text-align: center;
+            margin-bottom: 45px;
         }
 
         .tagline {
-            font-size: 1.3rem;
-            margin-bottom: 40px;
-            color: #44dd88;
-            font-weight: 500;
+            margin-top: 10px;
+            color: #cccccc;
+            font-size: 1.2rem;
         }
 
-        /* Opening problem statement */
+
+        /* ---------------------------------
+           Main content sections
+        --------------------------------- */
+
+        section {
+            margin-bottom: 45px;
+        }
 
         .pain-statement {
-            font-size: 1.2rem;
+            padding: 25px;
+            background: #303030;
+            border-left: 4px solid #22ccbb;
+            border-radius: 5px;
+        }
+
+        .pain-statement h2 {
             margin-bottom: 20px;
-            line-height: 1.85;
-            color: #d4dde8;
-            padding: 22px 28px;
-            text-align: left;
-            max-width: 696px;
-            margin-left: auto;
-            margin-right: auto;
-            background: #1e1e1e;
-            border-radius: 4px;
-        }
-
-        /* General content sections */
-
-        .coming-soon {
-            font-size: 1.2rem;
-            margin-bottom: 30px;
-            margin-top: 30px;
-            line-height: 1.85;
-            color: #d4dde8;
-            text-align: left;
-            max-width: 640px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        .coming-soon p + p {
-            margin-top: 20px;
-        }
-
-        .coming-soon strong {
-            color: #22ccbb;
-        }
-
-        /* Priest and bus driver story */
-
-        .parable-section {
-            max-width: 640px;
-            margin: 35px auto 40px;
-            padding: 28px 30px;
-            background: #1e1e1e;
-            border-left: 3px solid #22ccbb;
-            border-radius: 4px;
-            text-align: left;
-        }
-
-        .parable-section h2 {
-            color: #22ccbb;
-            font-size: 1.3rem;
-            line-height: 1.5;
-            margin-bottom: 20px;
-            text-align: left;
-        }
-
-        .parable-section p {
-            margin-bottom: 16px;
-            font-size: 1.05rem;
-            line-height: 1.8;
-        }
-
-        .parable-section p:last-child {
-            margin-bottom: 0;
         }
 
         .parable-section blockquote {
-            margin: 20px 0;
-            padding: 16px 20px;
-            border-left: 2px solid #44dd88;
+            margin: 25px 0;
+            padding: 20px 25px;
+            border-left: 4px solid #44dd88;
+            background: #303030;
             color: #44dd88;
+            font-size: 1.15rem;
             font-style: italic;
-            background: #252525;
         }
 
-        .parable-section .parable-moral {
-            color: #d4dde8;
+        .parable-moral {
             font-weight: 600;
         }
 
-        .parable-section .parable-connection {
+        .parable-connection {
             color: #22ccbb;
             font-weight: 600;
         }
 
-        /* Contact section */
 
-        .cta-section {
-            margin-top: 50px;
+        /* ---------------------------------
+           Astroid introduction
+        --------------------------------- */
+
+        .approach-section {
+            padding: 25px;
+            background: #303030;
+            border-radius: 5px;
         }
 
-        .cta-section h2 {
-            color: #22ccbb;
+
+        /* ---------------------------------
+           Contact section
+        --------------------------------- */
+
+        .contact-section {
+            text-align: center;
         }
 
-        .cta-section > p {
-            color: #d4dde8;
-            font-size: 1.0625rem;
-            line-height: 1.7;
+        .contact-form {
+            max-width: 600px;
+            margin: 25px auto;
             text-align: left;
-            max-width: 640px;
-            margin-left: auto;
-            margin-right: auto;
         }
 
-        .scarcity-note {
-            font-size: 1rem !important;
-            color: #f3b167 !important;
-            margin-bottom: 25px;
-            font-style: italic;
+        .contact-form label {
+            display: block;
+            margin-bottom: 8px;
         }
 
-        /* Email form */
-
-        .waitlist-form {
-            display: flex;
-            gap: 10px;
-            max-width: 500px;
-            margin: 30px auto;
-            flex-wrap: wrap;
-            justify-content: center;
-        }
-
-        .waitlist-form input {
-            flex: 1;
-            min-width: 250px;
-            padding: 15px 20px;
-            border: 1px solid #3a3a3a;
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            margin-bottom: 18px;
+            padding: 12px;
+            border: 1px solid #555555;
             border-radius: 4px;
-            font-size: 1rem;
-            background: #3a3a3a;
-            color: #f8fafc;
-            font-family: inherit;
+            background: #181818;
+            color: #ffffff;
+            font: inherit;
         }
 
-        .waitlist-form input::placeholder {
-            color: #aebccd;
+        .contact-form textarea {
+            min-height: 130px;
+            resize: vertical;
         }
 
-        .waitlist-form button {
-            padding: 15px 40px;
-            border: 0;
+        .contact-form button {
+            padding: 13px 25px;
+            border: none;
             border-radius: 4px;
             background: #22ccbb;
             color: #121212;
-            font-size: 1rem;
-            font-weight: 600;
+            font: inherit;
+            font-weight: 700;
             cursor: pointer;
-            font-family: inherit;
         }
 
-        /* YouTube link */
+        .contact-form button:hover {
+            background: #44dd88;
+        }
 
         .youtube-link {
-            margin-top: 30px;
+            margin-top: 25px;
         }
 
-        .youtube-link a {
-            color: #22ccbb;
-            text-decoration: none;
-            font-size: 1.1rem;
-            border-bottom: 2px solid transparent;
-            padding-bottom: 2px;
-        }
 
-        /* About section */
+        /* ---------------------------------
+           About section and footer
+        --------------------------------- */
 
         .about-note {
-            margin: 55px auto 0;
             padding-top: 30px;
-            border-top: 1px solid #3a3a3a;
-            max-width: 640px;
-            text-align: left;
-            font-size: .95rem;
-            line-height: 1.7;
-            color: #aebccd;
+            border-top: 1px solid #444444;
         }
 
-        /* Footer */
-
-        .footer {
+        footer {
             margin-top: 45px;
-            padding-top: 30px;
-            border-top: 1px solid #3a3a3a;
-            font-size: .95rem;
+            padding-top: 25px;
+            border-top: 1px solid #444444;
+            color: #aaaaaa;
+            font-size: 0.9rem;
+            text-align: center;
         }
 
-        .footer p {
-            color: #aebccd;
-        }
 
-        .footer p + p {
-            margin-top: 10px;
-        }
-
-        /* Mobile layout */
+        /* ---------------------------------
+           Mobile layout
+        --------------------------------- */
 
         @media (max-width: 600px) {
-
             body {
-                padding: 20px 0;
+                padding: 10px;
             }
 
             .container {
-                padding: 30px 20px;
-                margin: 0 20px;
-                width: calc(100% - 40px);
-                max-width: 100%;
-                overflow: hidden;
+                padding: 25px 20px;
             }
 
-            .logo {
-                font-size: 1.4rem;
-                margin-bottom: 15px;
-                white-space: nowrap;
+            h1 {
+                font-size: 2.1rem;
             }
 
-            .tagline {
-                font-size: 1.1rem;
-                margin-bottom: 30px;
-            }
-
-            .pain-statement {
-                font-size: 1rem;
-                padding: 18px 20px;
-            }
-
-            .coming-soon {
-                font-size: 1rem;
-                margin-bottom: 30px;
-            }
-
-            .parable-section {
-                margin: 30px auto;
-                padding: 22px 20px;
-            }
-
-            .parable-section h2 {
-                font-size: 1.15rem;
-            }
-
-            .parable-section p {
-                font-size: .98rem;
-            }
-
-            .parable-section blockquote {
-                padding: 14px 15px;
-            }
-
-            .cta-section {
-                margin-top: 40px;
-            }
-
-            .cta-section h2 {
-                font-size: 1.3rem;
-            }
-
-            .waitlist-form {
-                flex-direction: column;
-                margin: 25px auto;
-                max-width: 70%;
-            }
-
-            .waitlist-form input,
-            .waitlist-form button {
-                width: 100%;
-                max-width: 100%;
-                min-width: 0;
-                padding: 16px 18px;
-                font-size: .95rem;
-            }
-
-            .youtube-link {
-                margin-top: 35px;
-            }
-
-            .footer {
-                margin-top: 50px;
-                padding-top: 25px;
+            h2 {
+                font-size: 1.5rem;
             }
         }
-
     </style>
 </head>
 
+
 <body>
 
-    <main class="container">
+<div class="container">
 
-        <!-- Header -->
+    <!-- Header -->
 
-        <div class="logo">Joomla.Solutions</div>
+    <header>
+        <h1>Joomla.Solutions</h1>
 
-        <div class="tagline">
-            Escape the extensions and template cycle
-        </div>
-
-
-        <!-- Opening problem statement -->
-
-        <div class="pain-statement">
-
-            <p>
-                Is your site slow? Do updates break things? Are extensions conflicting,
-                leaving you paying for more fixes and support?
-            </p>
-
-            <p>
-                I spent a decade on that same extensions and template hamster wheel.
-                Every update brought uncertainty, and every new dependency created
-                something else that could go wrong.
-            </p>
-
-            <p>
-                Eventually, I realised the problem wasn't a lack of extensions.
-                It was a lack of understanding. Core Joomla and the Astroid Framework
-                already provide most of what you need. The key is learning to use
-                them properly, rather than constantly buying another solution.
-            </p>
-
-        </div>
+        <p class="tagline">
+            Escape the extensions and template cycle.
+        </p>
+    </header>
 
 
-        <!-- Priest and bus driver story -->
+    <!-- The problem -->
 
-        <section class="parable-section">
+    <section class="pain-statement" aria-labelledby="joomla-problems">
 
-            <h2>The Priest, the Bus Driver and a Lesson</h2>
+        <h2 id="joomla-problems">
+            Struggling to keep your Joomla website running smoothly?
+        </h2>
 
-            <p>
-                There's an old story about a priest and a bus driver who arrive in Heaven.
-            </p>
+        <p>
+            Is your site slow? Do updates break things? Are extensions
+            conflicting, leaving you paying for more fixes and support?
+        </p>
 
-            <p>
-                The priest is surprised to discover that the bus driver is held in
-                higher regard than he is. He asks the angel why.
-            </p>
+        <p>
+            I spent a decade on that same extensions and template
+            hamster wheel. Every update brought uncertainty, and
+            every new dependency created something else that could
+            go wrong.
+        </p>
 
-            <blockquote>
-                "When the priest preached, people fell asleep.
-                When the bus driver drove, people prayed!"
-            </blockquote>
+        <p>
+            Eventually, I realised the problem wasn't a lack of
+            extensions. It was a lack of understanding. I didn't
+            need to keep buying more tools. I needed to understand
+            the ones I already had and learn how to use them properly.
+        </p>
 
-            <p class="parable-moral">
-                It's a funny story, but it makes a good point:
-                what matters isn't how impressive your tools are,
-                but what you achieve with them.
-            </p>
-
-            <p>
-                The same is true with Joomla.
-            </p>
-
-            <p>
-                You don't always need another extension, template or subscription.
-                Often, you need to understand the tools you already have and learn
-                how to use them well.
-            </p>
-
-            <p class="parable-connection">
-                That's what Joomla.Solutions is about: building understanding,
-                mastering the foundations and creating websites you can actually control.
-            </p>
-
-        </section>
+    </section>
 
 
-        <!-- Who the site is for -->
+    <!-- The parable -->
 
-        <div class="coming-soon">
+    <section class="parable-section" aria-labelledby="parable-heading">
 
-            <p>
-                Joomla.Solutions is for beginners finding their footing,
-                DIY site owners keeping things running, and people building
-                sites for clients. That last group feels it most: not just
-                fixing their own work, but answering to someone who paid for it.
-            </p>
+        <h2 id="parable-heading">
+            The Priest, the Bus Driver and a Lesson
+        </h2>
 
-        </div>
+        <p>
+            There's an old story about a priest and a bus driver
+            who arrive in Heaven.
+        </p>
+
+        <p>
+            The priest is surprised to discover that the bus driver
+            is held in higher regard than he is. He asks the angel why.
+        </p>
+
+        <blockquote>
+            "When the priest preached, people fell asleep.
+            When the bus driver drove, people prayed!"
+        </blockquote>
+
+        <p class="parable-moral">
+            It's a funny story, but it makes a good point:
+            what matters isn't how impressive your tools are,
+            but what you achieve with them.
+        </p>
+
+        <p>
+            The same is true with Joomla.
+        </p>
+
+        <p>
+            You don't always need another extension, template or
+            subscription. Often, you need to understand the tools
+            you already have and learn how to use them well.
+        </p>
+
+        <p class="parable-connection">
+            That's what Joomla.Solutions is about: building
+            understanding, mastering the foundations and creating
+            websites you can actually control.
+        </p>
+
+    </section>
 
 
-        <!-- Contact section -->
+    <!-- Who the site is for -->
 
-        <section class="cta-section">
+    <section aria-labelledby="who-its-for">
 
-            <h2 style="margin-bottom: 20px; font-size: 1.5rem;">
-                Tell me what broke on you
-            </h2>
+        <h2 id="who-its-for">
+            Who is Joomla.Solutions for?
+        </h2>
 
-            <p style="margin-bottom: 10px;">
-                If any of this rings a bell, I would genuinely like to hear the story.
-                Which component or template it was, what it cost you, how you got out,
-                if you got out. You are not the only one, and it helps me work out
-                what is actually worth building.
-            </p>
+        <p>
+            Joomla.Solutions is for beginners finding their footing,
+            DIY site owners keeping things running, and people
+            building websites for clients.
+        </p>
 
-            <p class="scarcity-note">
-                No launch, no course pitch, no hard sell. I am just collecting
-                real stories from real people first. Leave an email if you are
-                happy to swap a few words.
-            </p>
+        <p>
+            That last group feels it most: not just fixing their
+            own work, but answering to someone who paid for it.
+        </p>
+
+    </section>
 
 
-            <!-- Contact form -->
+    <!-- Your approach and Astroid -->
 
-            <form
-                class="waitlist-form"
-                action="https://formspree.io/f/mlgwbbzl"
-                method="POST"
+    <section class="approach-section" aria-labelledby="approach-heading">
+
+        <h2 id="approach-heading">
+            A better way to build Joomla websites
+        </h2>
+
+        <p>
+            My approach starts with understanding Joomla itself.
+            Before adding another extension or looking for another
+            template, it helps to understand what Joomla already
+            offers and how its different parts work together.
+        </p>
+
+        <p>
+            That means getting comfortable with the fundamentals:
+            articles, categories, menus, and the way Joomla
+            organises your content.
+        </p>
+
+        <p>
+            One of the tools I use in this approach is the
+            <a href="https://astroidframe.work/" target="_blank" rel="noopener noreferrer">
+                Astroid Framework
+            </a>.
+            It provides a flexible foundation for building Joomla
+            websites and gives us another way to put those
+            fundamentals into practice.
+        </p>
+
+        <p>
+            I'll show you how these tools fit together, what they
+            can do, and how to make informed decisions about what
+            your website actually needs.
+        </p>
+
+    </section>
+
+
+    <!-- Contact / call to action -->
+
+    <section class="contact-section" aria-labelledby="contact-heading">
+
+        <h2 id="contact-heading">
+            Tell me what broke on you
+        </h2>
+
+        <p>
+            What has been frustrating you about Joomla?
+            What have you struggled to understand?
+            What would you like to learn?
+        </p>
+
+        <p>
+            I'd like to hear about it. Your questions and experiences
+            can help shape the content and lessons I create.
+        </p>
+
+        <form
+            class="contact-form"
+            action="https://formspree.io/f/mlgwbbzl"
+            method="POST"
+        >
+
+            <label for="name">Your name</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
             >
 
-                <input
-                    type="hidden"
-                    name="_next"
-                    value="https://joomla.solutions"
-                >
+            <label for="email">Your email address</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+            >
 
-                <input
-                    type="hidden"
-                    name="_subject"
-                    value="Freelancer story - Joomla Solutions"
-                >
+            <label for="message">What's been happening?</label>
+            <textarea
+                id="message"
+                name="message"
+                required
+            ></textarea>
 
-                <input
-                    type="email"
-                    name="email"
-                    placeholder="your.email@example.com"
-                    required
-                >
+            <button type="submit">
+                Send your message
+            </button>
 
-                <button type="submit">
-                    Reach out
-                </button>
+        </form>
 
-            </form>
+        <p class="youtube-link">
+            In the meantime, you can find me on
+            <a
+                href="https://www.youtube.com/@Astroid-Joomla-Seamlessly"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                YouTube
+            </a>.
+        </p>
 
-
-            <!-- YouTube link -->
-
-            <div class="youtube-link">
-
-                <p>
-                    Or carry on watching me do it the hard way, free:
-                </p>
-
-                <p style="margin-top: 10px;">
-
-                    <a
-                        href="https://www.youtube.com/@Astroid-Joomla-Seamlessly"
-                        target="_blank"
-                        rel="noopener"
-                    >
-                        40+ Free Joomla Tutorials on YouTube
-                    </a>
-
-                </p>
-
-            </div>
-
-        </section>
+    </section>
 
 
-        <!-- Personal introduction -->
+    <!-- About -->
 
-        <div class="about-note">
+    <section class="about-note" aria-labelledby="about-heading">
 
-            <p>
-                My name is Paul Staub and here is my story in three acts.
-                Act one: once upon a time I set out to build a community site
-                on Joomla 1.5. Act two: I spent a decade extending, building,
-                and breaking it, in that order. Act three: I went back to the
-                drawing board and built something far simpler, with Astroid.
+        <h2 id="about-heading">
+            A little about me
+        </h2>
 
-                In a parallel life I am a video editor and Apple Authorized
-                Trainer of 30+ years, which is probably why I care this much
-                about doing things properly.
+        <p>
+            My Joomla journey started with a community website
+            built using Joomla 1.5. Like many people, I gradually
+            found myself adding extensions, trying templates and
+            looking for solutions whenever something didn't work
+            quite as expected.
+        </p>
 
-                Last but by no means least: none of this would be possible
-                without the wonderful people in the Astroid Discussions Group
-                and the wider Joomla community.
-            </p>
+        <p>
+            I spent years extending, building and sometimes
+            breaking things. Eventually, I began to realise that
+            a simpler approach was possible. Understanding the
+            foundations made a much bigger difference than
+            constantly adding more tools.
+        </p>
 
-        </div>
+        <p>
+            Away from Joomla, I've spent more than 30 years working
+            with video editing and as an Apple Authorised Trainer.
+            Teaching people to understand the tools they use has
+            always been a big part of what I do.
+        </p>
+
+        <p>
+            I'm also grateful to the Astroid Discussions Group
+            and the wider Joomla community. Much of what I've
+            learned has come from the generosity of people who
+            share their knowledge and experience.
+        </p>
+
+    </section>
 
 
-        <!-- Footer -->
+    <!-- Footer -->
 
-        <footer class="footer">
+    <footer>
 
-            <p>
-                Joomla.Solutions © 2026
-            </p>
+        <p>
+            Joomla.Solutions &copy; 2026
+        </p>
 
-            <p>
-                Core Joomla, done properly. No dependency you did not choose
-                and cannot control.
-            </p>
+        <p>
+            Core Joomla, done properly. No dependency you did
+            not choose and cannot control.
+        </p>
 
-        </footer>
+    </footer>
 
-    </main>
+</div>
 
 </body>
 </html>
