@@ -24,17 +24,25 @@
             box-sizing: border-box;
         }
 
+        /* One number for the space above AND below every divider line */
+        :root {
+            --divider-space: 45px;
+            /* One number for the gap between blocks inside a section */
+            --block-space: 16px;
+        }
+
         body {
             margin: 0;
             padding: 30px 15px;
             background: #121212;
-            color: #eeeeee;
+            color: #d4dde8;
             font-family: 'Proza Libre', sans-serif;
             line-height: 1.7;
         }
 
         .container {
-            max-width: 900px;
+            /* Rule 1: a 580px text column (about 70 characters per line in Proza Libre), plus 2 x 45px side padding */
+            max-width: 670px;
             margin: 0 auto;
             padding: 45px;
             background: #252525;
@@ -53,17 +61,18 @@
         
      h2 {
     margin-top: 0;
+    margin-bottom: var(--block-space);
     color: #22ccbb;
     font-size: 1.4rem;
     line-height: 1.3;
 }
         
         p {
-            margin: 0 0 20px;
+            margin: 0 0 var(--block-space);
         }
 
         a {
-            color: #44dd88;
+            color: #22ccbb;
             text-decoration: none;
         }
 
@@ -78,11 +87,11 @@
 
 header {
     text-align: center;
-    margin-bottom: 25px;
+    margin-bottom: var(--divider-space);
 }
 
 header h1 {
-    font-size: 2.2rem;
+    font-size: 2.8rem;
     line-height: 1.2;
 }
 
@@ -106,38 +115,41 @@ header h1 {
 --------------------------------- */
 
 section {
-    margin-bottom: 45px;
+    margin-bottom: var(--divider-space);
+    /* Rule 3: a line between every section */
+    padding-top: var(--divider-space);
+    border-top: 1px solid #444444;
 }
 
 .pain-statement {
-    padding: 25px 0;
+    padding-top: var(--divider-space);
     background: transparent;
     border-top: 1px solid #444444;
 }
 
 .pain-statement h2 {
-    margin-bottom: 20px;
+    margin-bottom: var(--block-space);
 }
 
 /* Divider above the parable */
 
 .parable-section {
-    padding-top: 15px;
+    padding-top: var(--divider-space);
     border-top: 1px solid #444444;
 }
 
 .parable-section blockquote {
-    margin: 25px 0;
+    margin: var(--block-space) 0;
     padding: 20px 25px;
-    border-left: 4px solid #44dd88;
+    border-left: 4px solid #22ccbb;
     background: #303030;
-    color: #44dd88;
+    color: #22ccbb;
     font-size: 1.15rem;
     font-style: italic;
 }
 
 .parable-moral {
-    font-weight: 600;
+    font-weight: 400;
 }
 
 .parable-connection {
@@ -151,12 +163,12 @@ section {
         --------------------------------- */
 
         .contact-section {
-            text-align: center;
+            text-align: left;
         }
 
         .contact-form {
             max-width: 600px;
-            margin: 25px auto;
+            margin: var(--block-space) auto;
             text-align: left;
         }
 
@@ -167,6 +179,7 @@ section {
 
         .contact-form input,
         .contact-form textarea {
+            display: block;
             width: 100%;
             margin-bottom: 18px;
             padding: 12px;
@@ -198,7 +211,7 @@ section {
         }
 
         .youtube-link {
-            margin-top: 25px;
+            margin-top: var(--block-space);
         }
 
 
@@ -207,13 +220,13 @@ section {
         --------------------------------- */
 
         .about-note {
-            padding-top: 30px;
+            padding-top: var(--divider-space);
             border-top: 1px solid #444444;
         }
 
         footer {
-            margin-top: 45px;
-            padding-top: 25px;
+            margin-top: var(--divider-space);
+            padding-top: var(--divider-space);
             border-top: 1px solid #444444;
             color: #aaaaaa;
             font-size: 0.9rem;
@@ -231,7 +244,7 @@ section {
             }
 
             .container {
-                padding: 25px 20px;
+                padding: 40px 20px 25px;
             }
 
             h1 {
@@ -239,7 +252,7 @@ section {
             }
 
             h2 {
-                font-size: 1.5rem;
+                font-size: 1.25rem;
             }
         }
     </style>
@@ -266,7 +279,7 @@ section {
     <section class="pain-statement" aria-labelledby="joomla-problems">
 
         <h2 id="joomla-problems">
-            Struggling to keep your Joomla website running smoothly?
+            Is Joomla fighting you?
         </h2>
 
         <p>
@@ -296,15 +309,12 @@ section {
     <section class="parable-section" aria-labelledby="parable-heading">
 
         <h2 id="parable-heading">
-            The Priest, the Bus Driver and a Lesson
+            The Priest and the Bus Driver
         </h2>
 
         <p>
             There's an old story about a priest and a bus driver
             who arrive in Heaven.
-        </p>
-
-        <p>
             The priest is surprised to discover that the bus driver
             is held in higher regard than he is. He asks the angel why.
         </p>
@@ -318,13 +328,7 @@ section {
             It's a funny story, but it makes a good point:
             what matters isn't how impressive your tools are,
             but what you achieve with them.
-        </p>
-
-        <p>
             The same is true with Joomla.
-        </p>
-
-        <p>
             You don't always need another extension, template or
             subscription. Often, you need to understand the tools
             you already have and learn how to use them well.
@@ -344,16 +348,13 @@ section {
     <section aria-labelledby="who-its-for">
 
         <h2 id="who-its-for">
-            Who is Joomla.Solutions for?
+            Is this for you?
         </h2>
 
         <p>
             Joomla.Solutions is for beginners finding their footing,
             DIY site owners keeping things running, and people
             building websites for clients.
-        </p>
-
-        <p>
             That last group feels it most: not just fixing their
             own work, but answering to someone who paid for it.
         </p>
@@ -366,7 +367,7 @@ section {
     <section class="approach-section" aria-labelledby="approach-heading">
 
         <h2 id="approach-heading">
-            A better way to build Joomla websites
+            Solid foundations first
         </h2>
 
         <p>
@@ -384,9 +385,7 @@ section {
 
         <p>
             One of the tools I use in this approach is the
-            <a href="https://astroidframe.work/" target="_blank" rel="noopener noreferrer">
-                Astroid Framework
-            </a>.
+            <a href="https://astroidframe.work/" target="_blank" rel="noopener noreferrer">Astroid Framework</a>.
             It provides a flexible foundation for building Joomla
             websites and gives us another way to put those
             fundamentals into practice.
@@ -458,13 +457,7 @@ section {
 
         <p class="youtube-link">
             In the meantime, you can find me on
-            <a
-                href="https://www.youtube.com/@Astroid-Joomla-Seamlessly"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                YouTube
-            </a>.
+            <a href="https://www.youtube.com/@Astroid-Joomla-Seamlessly" target="_blank" rel="noopener noreferrer">YouTube</a>.
         </p>
 
     </section>
